@@ -342,6 +342,8 @@ footer {
 
 .lab-name {
     display: block;
+    font-size: clamp(30px, 4vw, 44px);
+    font-weight: 600;
 }
 
 .lab-short-name {
@@ -352,4 +354,8 @@ footer {
     letter-spacing: 1px;
     margin-top: 8px;
     text-align: center;
+}
+
+header .brand:hover {
+    text-decoration: none;
 }
